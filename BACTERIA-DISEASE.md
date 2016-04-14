@@ -15,3 +15,13 @@
 1. Бинарная корреляция (BIN): есть бактерии - есть болезнь, нет бактерий - нет болезни
 
 Вот табличка слов, распределённым по этим 4 группам: https://docs.google.com/spreadsheets/d/1iuGnBr18jfYEHsKN0KC9okG1X5xjAeZrxPbF3HduAjU/edit?usp=sharing
+
+И увидели следующие очень удачные фразы в кратчайших путях:
+
+* abundance [increase] associated: COR +
+* bacterium identified analysis patients: BIN
+* increase associated: COR +
+* associated risk: COR +
+* levels associated: COR +
+* abundance observed patients: COR +
+    underrepresented microbiota patients: COR -
