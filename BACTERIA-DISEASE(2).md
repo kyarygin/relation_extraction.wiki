@@ -17,7 +17,7 @@
 2) [B] → (0-2 nodes) → [INCREASE|DECREASE] →...→ [D]
 
 
-3) [B] →...→[CAUSE|PREVENT]→(0-1 nodes)→[D]
+3) [B] → ... →[CAUSE|PREVENT]→ (0-1 nodes) →[D]
 
 
 4) [B] → ... → [CORELL] → ... → [D]
