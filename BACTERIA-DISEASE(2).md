@@ -31,3 +31,41 @@ NEG_QUAL - слово, однокоренное с одним из следую�
 INCREASE - слово, однокоренное с _increase_
 
 DECREASE - слово, однокоренное с _decrease_
+
+* **Паттерн 3**
+```
+[B] →...→[CAUSE|PREVENT]→(0-1 nodes)→[D]
+```
+Паттерн для групп отношений 1, 2
+
+CAUSE - слово, однокоренное с одним из следующих: _cause, provoke, exacerbate, induce, initiate, promote, stimulate, dampen_
+
+PREVENT - слово, однокоренное с одним из следующих: _prevent, attenuate, inhibit, ameliorate, alleviate, counteract, mitigate, protect, suppress, treat_
+
+* **Паттерн 4**
+```
+[B] → ... → [CORELL] → ... → [D]
+                ⤷?[NEG|INVERS]
+```
+Паттерн для групп отношений 3, 4
+
+CORELL - слово, однокоренное с _correlate_
+
+NEG - слово, однокоренное с _negatively_
+
+INVERS - слово, однокоренное с _inversely_
+
+* **Паттерн 5**
+```
+[B] → [D]
+       ⤷ [CAUSE|PREVENT]
+```
+Паттерн для групп отношений 1, 2
+
+CAUSE - слово, однокоренное с одним из следующих: _cause, provoke, exacerbate, induce, initiate, promote, stimulate, dampen_
+
+PREVENT - слово, однокоренное с одним из следующих: _prevent, attenuate, inhibit, ameliorate, alleviate, counteract, mitigate, protect, suppress, treat_
+
+### Валидация
+
+[True positive и False positive предложения, подошедшие под паттерны](https://docs.google.com/spreadsheets/d/1Kl8Xvbi-3_kMoAwutCXIerK8NCxf0YlqFSA_b5-TAIE/edit?usp=sharing)
